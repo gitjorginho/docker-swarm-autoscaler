@@ -1,0 +1,11 @@
+docker exec -i voegestor_api-banco-1 mysql -u root -p123456 voegestor < ./backup.sql
+
+scp -P 22022 root@129.121.45.158:/var/www/html/api/backup.sql ./
+
+
+Perfil DISC: Estabilidade + Conformidade (SC)
+Estilo dominante: S (28%).
+Forças: Organização, paciência, confiabilidade, consistência e execução cuidadosa.
+
+
+Prometheus, Grafana, cAdvisor
